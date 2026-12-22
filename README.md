@@ -2,7 +2,8 @@
 
 **DevOps Manager | Cloud Infrastructure | Automation Enthusiast**
 
-Welcome to my GitHub profile! I'm passionate about building reliable, scalable infrastructure and automating everything in between.
+Welcome to my GitHub profile! 
+I'm passionate about building reliable, scalable infrastructure and automating everything in between.
 ---
 
 ## 🚀 About Me
@@ -24,13 +25,6 @@ I love solving complex infrastructure challenges and sharing knowledge with the 
 - Contributing to open-source DevOps projects
 - Building automation frameworks for infrastructure management
 - Learning about AI/ML ops and MLOps practices
----
-
-## 📊 GitHub Stats
-
-- 🔗 [View my repositories](https://github.com/praveenraghav01?tab=repositories)
-- 📈 [Check my contributions](https://github.com/praveenraghav01)
-- ⭐ Feel free to star interesting projects!
 ---
 
 ## 📫 Let's Connect!
